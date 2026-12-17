@@ -2,6 +2,7 @@
 
 One line, at most 200 characters, in the smart fridge's own voice,
 written to /output/entry.txt for the pairwise AI judge.
+Revised after a local run: the line is unchanged, only this note added.
 """
 import os
 
